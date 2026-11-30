@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lonchería Los Amigos</title>
+<style>
+:root{--bg:#fbf3ea;--card:#fff;--ink:#2a1d17;--mute:#6f5d52;--red:#c8283a;--green:#1f7a48;--line:#ecd9c8;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c1411;--card:#2a1e19;--ink:#f6e9dc;--mute:#c4ad9d;--red:#ff6b7a;--green:#59c98a;--line:#47342b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1c1411;--card:#2a1e19;--ink:#f6e9dc;--mute:#c4ad9d;--red:#ff6b7a;--green:#59c98a;--line:#47342b;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{text-align:center;padding:48px 20px 28px;border-bottom:6px solid transparent;border-image:linear-gradient(90deg,var(--green) 33%,var(--line) 33% 66%,var(--red) 66%) 1}
+h1{font:700 clamp(2rem,7vw,3.4rem)/1.1 Georgia,serif;margin:0;letter-spacing:.5px}
+header p{margin:10px 0 0;color:var(--mute)}
+.badge{display:inline-block;margin-top:14px;padding:4px 14px;border-radius:99px;background:var(--red);color:#fff;font-size:.85rem;font-weight:600}
+main{max-width:860px;margin:0 auto;padding:24px 16px 56px}
+section{margin-top:28px}
+h2{font:700 1.5rem Georgia,serif;color:var(--green);margin:0 0 4px}
+.sub{color:var(--mute);font-size:.9rem;margin:0 0 12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 18px}
+.row{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.row:last-child{border-bottom:0}
+.row b{display:block}
+.row small{color:var(--mute)}
+.price{font-weight:700;color:var(--red);white-space:nowrap;text-align:right}
+.price small{display:block;font-weight:400}
+.num{color:var(--red);font-weight:700;margin-right:6px}
+.opts{display:block;margin-top:6px;font-size:.88rem;font-weight:600;color:var(--green)}
+footer{text-align:center;color:var(--mute);padding:0 16px 40px;font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+<h1>Lonchería Los Amigos</h1>
+<p>Fresh Mexican food, straight from the truck</p>
+<span class="badge">All prices include tax</span>
+<p style="margin-top:14px;font-size:1.1rem;font-weight:600">Call us: <a href="tel:+16123889167" style="color:var(--red);text-decoration:none">612-388-9167</a></p>
+</header>
+<main>
+
+<section>
+<h2>Platillos</h2>
+<p class="sub">Fajitas, alambres and more. Fajitas are served with rice &amp; beans.</p>
+<div class="card">
+<div class="row"><div><b><span class="num">#1</span>Fajitas</b><small>Served with rice &amp; beans.</small><span class="opts">Choose your meat: Asada (steak) · Pollo (chicken) · Mix (mixed meats)</span></div><div class="price">$14.50</div></div>
+<div class="row"><div><b><span class="num">#1</span>Fajitas de Camarones</b><small>Cooked shrimp, served with rice &amp; beans.</small></div><div class="price">$15.50</div></div>
+<div class="row"><div><b><span class="num">#3</span>Alambres</b><span class="opts">Choose your meat: Asada (steak) · Pollo (chicken) · Al pastor (marinated pork)</span></div><div class="price">$13.50</div></div>
+<div class="row"><div><b><span class="num">#3</span>Alambres de Camarones</b><small>Shrimp.</small></div><div class="price">$14.50</div></div>
+<div class="row"><div><b><span class="num">#4</span>Veggie Quesadilla</b><small>Peppers, onions and mushrooms. Served with rice &amp; beans.</small></div><div class="price">$13.00</div></div>
+</div>
+</section>
+
+<section>
+<h2>Desayuno</h2>
+<div class="card">
+<div class="row"><div><b><span class="num">#5</span>Breakfast Burrito</b><small>Available all day.</small><span class="opts">Choose one: Ham &amp; egg · Chorizo &amp; egg · Mexican (onion, jalapeño, tomato, egg &amp; mozzarella cheese)</span></div><div class="price">$8.00</div></div>
+<div class="row"><div><b><span class="num">#7</span>Chilaquiles</b><small>Tortilla chips with 2 eggs, cheese, sour cream, onion &amp; asada (steak).</small><span class="opts">Choose your salsa: Green · Red</span></div><div class="price">$14.00</div></div>
+</div>
+</section>
+
+<section>
+<h2>Burritos, Quesadillas &amp; Tacos</h2>
+<div class="card">
+<div class="row"><div><b><span class="num">#8</span>Burritos <small>(or bowl)</small></b><small>With rice, beans, cheese, sour cream, tomato &amp; onion.</small><span class="opts">Choose your meat: Pollo (chicken) · Asada (steak) · Al pastor (marinated pork)</span><span class="opts">Choose your style: Burrito or bowl</span></div><div class="price">$11.50</div></div>
+<div class="row"><div><b><span class="num">#9</span>Quesadilla</b><small>Served with rice &amp; beans.</small><span class="opts">Choose your meat: Al pastor (marinated pork) · Pollo (chicken) · Asada (steak)</span></div><div class="price">$13.00</div></div>
+<div class="row"><div><b><span class="num">#10</span>Taco Combo</b><small>4 tacos, served with rice &amp; beans.</small><span class="opts">Choose your meat: Al pastor (marinated pork) · Asada (steak) · Pollo (chicken)</span></div><div class="price">$16.00<small>or $3.75 each</small></div></div>
+</div>
+</section>
+
+<section>
+<h2>Tortas</h2>
+<div class="card">
+<div class="row"><div><b><span class="num">#11</span>De Res</b><small>Shredded steak</small></div><div class="price">$12.50</div></div>
+<div class="row"><div><b><span class="num">#11</span>Pollo</b><small>Chicken</small></div><div class="price">$12.50</div></div>
+<div class="row"><div><b><span class="num">#11</span>Cubana</b><small>Mixed meats</small></div><div class="price">$14.50</div></div>
+</div>
+</section>
+
+<section>
+<h2>Bebidas</h2>
+<div class="card">
+<div class="row"><b>Jarritos</b><div class="price">$3.00</div></div>
+<div class="row"><b>Can Soda</b><div class="price">$1.50</div></div>
+<div class="row"><b>Bottle Coke</b><div class="price">$4.00</div></div>
+</div>
+</section>
+
+</main>
+<footer>Lonchería Los Amigos &middot; <a href="tel:+16123889167" style="color:inherit">612-388-9167</a> &middot; Menu and prices may change.</footer>
+</body>
+</html>
